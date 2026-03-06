@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou Maria Clara 👋
 
-<!--
-**Cla0705/cla0705** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software  
+💻 Desenvolvedora em formação com foco em Java e Backend  
+📍 Altos - PI  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias que estou estudando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Programação Orientada a Objetos (POO)
+- Spring Boot
+- APIs REST
+- MySQL
+- Git e GitHub
+
+## 📂 Projetos em destaque
+
+🔹 Banco Digital com Java  
+https://github.com/cla0705/lab-banco-digital-oo
+
+🔹 API REST com Spring Boot  
+https://github.com/cla0705/santander-dev-week-2023-API
+
+🔹 Jogo Sudoku em Java  
+https://github.com/cla0705/Sudoku
+
+🔹 Desafios de Controle de Fluxo  
+https://github.com/cla0705/DesafioControleFluxo
+
+## 📫 Contato
+
+LinkedIn: https://www.linkedin.com/in/mariaclara00

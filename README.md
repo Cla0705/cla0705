@@ -10,14 +10,14 @@ Aprendendo a construir projetos escaláveis, com foco em **arquitetura, performa
 ## 🌐 Onde me encontrar
 
 <p align="left">
-  <a href="http://github.com/cla0705">
+  <a href="https://github.com/cla0705">
     <img src="https://img.shields.io/badge/GitHub-CLA0705-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="www.linkedin.com/in/mariaclara00">
+  <a href="https://www.linkedin.com/in/mariaclara00">
     <img src="https://img.shields.io/badge/LinkedIn-MARIACLARA00-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:mariaclarap819@gmail.com">
-    <img src="https://img.shields.io/badge/Email-MARIACLARAP819@GMAIL.COM-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-MARIACLARAP819-181717?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 

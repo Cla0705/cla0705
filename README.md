@@ -16,8 +16,8 @@ Aprendendo a construir projetos escaláveis, com foco em **arquitetura, performa
   <a href="https://www.linkedin.com/in/mariaclara00">
     <img src="https://img.shields.io/badge/LinkedIn-MARIACLARA00-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:mariaclarap819@gmail.com">
-    <img src="https://img.shields.io/badge/Email-MARIACLARAP819-181717?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:mariaclarap819@gmail.com?subject=Contato&body=Olá Maria Clara, tudo bem?">
+    <img src="https://img.shields.io/badge/Email-MARIACLARAP819@GMAIL.COM-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -61,18 +61,9 @@ Aprendendo a construir projetos escaláveis, com foco em **arquitetura, performa
 
 ---
 
-## 📚 Projetos Acadêmicos
+## 📊 Estatísticas do GitHub
 
-### 🔹 Simulador de Sistema Bancário (Java)
-- Implementação de depósitos, saques e transferências.  
-- Estruturação de classes e métodos para operações financeiras.  
-- Projeto focado em **Programação Orientada a Objetos**.  
-- [Ver no GitHub](https://github.com/cla0705) <!-- substitua pelo link direto -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cla0705&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cla0705&layout=compact&theme=radical)
 
 ---
-
-### 🔹 API REST de Serviços Bancários (Java + Spring Boot)
-- Desenvolvimento de API REST em **Java 17** e **Spring Boot**.  
-- Criação de endpoints para gerenciamento de dados e operações bancárias.  
-- Projeto voltado para **arquitetura limpa** e manipulação de dados.  
-- [Ver no GitHub](https://github.com/cla0705) <!-- substitua pelo link direto -->
